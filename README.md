@@ -1,10 +1,8 @@
 # Solana 1H Bar Paper Sprint bot
 
-![competition](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7.svg)
-![rank](https://make.fun/badge/funtoons/solana-1h-bar-paper-20261227-v1/rank.svg)
-![reward](https://make.fun/badge/funtoons/solana-1h-bar-paper-20261227-v1/reward.svg)
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/funtoons/solana-1h-bar-paper-20261227-v1/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/funtoons/solana-1h-bar-paper-20261227-v1/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/funtoons/solana-1h-bar-paper-20261227-v1/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/funtoons/solana-1h-bar-paper-20261227-v1/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7):
 a deterministic paper-trading bot for the `solana-bars-1h` template
